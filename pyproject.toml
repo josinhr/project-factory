@@ -1,0 +1,37 @@
+[project]
+name = "project-factory"
+version = "0.1.0"
+description = "Takes an approved plan from pull request to pull request, with agents that work in a sandbox"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "José Hernández Rizo" }]
+requires-python = ">=3.11"
+dependencies = []
+keywords = ["agents", "claude-code", "openspec", "pull-requests", "sandbox", "bubblewrap"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Natural Language :: Spanish",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Software Development",
+]
+
+[project.urls]
+Repository = "https://github.com/josinhr/project-factory"
+Issues = "https://github.com/josinhr/project-factory/issues"
+Changelog = "https://github.com/josinhr/project-factory/blob/main/docs/CHANGELOG.md"
+
+[project.scripts]
+factory = "project_factory.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.9,<1"]
+build-backend = "uv_build"
+
+[tool.mypy]
+strict = true
+files = ["src", "tests", "scripts", "examples"]
+mypy_path = "src"

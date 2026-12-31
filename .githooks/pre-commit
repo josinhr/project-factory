@@ -1,0 +1,9 @@
+#!/bin/sh
+# The quick checks, before each commit: all of them run on GitHub. Turn it on once in each copy of the repository, from its root:
+#   ln -s ../../.githooks/pre-commit .git/hooks/pre-commit
+set -eu
+cd "$(git rev-parse --show-toplevel)"
+# Git sets these for its hooks. With them the commands could work on another repository, or sign with the name of this commit, which stays if Git has no other.
+for name in $(git rev-parse --local-env-vars) $(unset GIT_CONFIG_PARAMETERS GIT_CONFIG_COUNT; git config user.email >/dev/null && echo GIT_AUTHOR_NAME GIT_AUTHOR_EMAIL GIT_AUTHOR_DATE GIT_COMMITTER_NAME GIT_COMMITTER_EMAIL GIT_COMMITTER_DATE); do unset "$name"; done
+trap 'test $? -eq 0 || echo "What to do: fix what failed above and commit again." >&2' EXIT
+python3 scripts/verify.py --quick

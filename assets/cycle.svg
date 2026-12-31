@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 332" role="img" aria-labelledby="title what">
+  <title id="title">The cycle of project-factory</title>
+  <desc id="what">You approve a plan. By itself, on your computer: an agent builds one phase in a sandbox, your checks run in a clean copy, and another agent reviews it. If something is not right, it tries again; after two failures it asks you. Then there is a pull request: you try it and merge it, and the next phase starts.</desc>
+  <!-- cycle.es.svg is the same drawing in Spanish: change both. It has its own background, so that it can be read on any page -->
+  <style>
+    text { font-family: system-ui, -apple-system, "Segoe UI", "Noto Sans", sans-serif; fill: #1f2328 }
+    .main { font-size: 15px; font-weight: 600; text-anchor: middle }
+    .more { font-size: 13.5px; text-anchor: middle; fill: #59636e }
+    .side { font-size: 13.5px; fill: #59636e }
+    .page { fill: #ffffff; stroke: #d1d9e0 }
+    .alone { fill: #f6f8fa; stroke: #d1d9e0 }
+    .box { fill: #ffffff; stroke: #818b98 }
+    .you { fill: #ddf4ff; stroke: #0969da; stroke-width: 1.5 }
+    .way { fill: none; stroke: #59636e; stroke-width: 1.75 }
+    .back { stroke-dasharray: 5 4 }
+    .tip { fill: #59636e }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #f0f6fc }
+      .more, .side { fill: #9ba3ad }
+      .page { fill: #0d1117; stroke: #3d444d }
+      .alone { fill: #151b23; stroke: #3d444d }
+      .box { fill: #0d1117; stroke: #656c76 }
+      .you { fill: #0c2d4e; stroke: #4493f8 }
+      .way { stroke: #9ba3ad }
+      .tip { fill: #9ba3ad }
+    }
+  </style>
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path class="tip" d="M0 0 10 5 0 10z" />
+    </marker>
+  </defs>
+  <rect class="page" x="0.5" y="0.5" width="719" height="331" rx="10" />
+  <rect class="alone" x="12.5" y="134.5" width="695" height="185" rx="8" />
+  <text class="side" x="238" y="158">By itself, on your computer</text>
+
+  <rect class="you" x="24" y="24" width="166" height="62" rx="8" />
+  <text class="main" x="107" y="60">You approve a plan</text>
+  <rect class="you" x="496" y="24" width="200" height="62" rx="8" />
+  <text class="main" x="596" y="50">You try it and merge it</text>
+  <text class="more" x="596" y="71">on GitHub</text>
+
+  <rect class="box" x="28" y="178" width="196" height="66" rx="8" />
+  <text class="main" x="126" y="206">An agent builds</text>
+  <text class="more" x="126" y="227">one phase, in a sandbox</text>
+  <rect class="box" x="262" y="178" width="196" height="66" rx="8" />
+  <text class="main" x="360" y="206">Your checks run</text>
+  <text class="more" x="360" y="227">in a clean copy</text>
+  <rect class="box" x="496" y="178" width="196" height="66" rx="8" />
+  <text class="main" x="594" y="206">Another agent reviews</text>
+  <text class="more" x="594" y="227">in another copy</text>
+
+  <path class="way" marker-end="url(#tip)" d="M107 86V176" />
+  <path class="way" marker-end="url(#tip)" d="M224 211H260" />
+  <path class="way" marker-end="url(#tip)" d="M458 211H494" />
+  <path class="way" marker-end="url(#tip)" d="M594 178V88" />
+  <text class="side" x="584" y="117" text-anchor="end">pull request</text>
+  <path class="way" marker-end="url(#tip)" d="M496 55H214Q206 55 206 63V176" />
+  <text class="more" x="352" y="46">the next phase starts</text>
+  <path class="way back" d="M594 244V266Q594 274 586 274H360M360 244V274" />
+  <path class="way back" marker-end="url(#tip)" d="M360 274H134Q126 274 126 266V246" />
+  <text class="more" x="360" y="299">if it is not right, it tries again; after two failures, it asks you</text>
+</svg>

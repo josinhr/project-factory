@@ -1,0 +1,50 @@
+{
+  "harness_version": "4.1.0",
+  "source_commit": "a54ad26975546852eb12246594ef277351663210",
+  "mode": "tracked",
+  "block_sha256": "af89be77e3c858d0a7b2e2abc84c8e92d3a409c2442ca75aaeff5c9789d48eca",
+  "skills": {
+    "architecture": {
+      "sha256": "9ab58dc840db36c13475dd4c6e0a9556c83408b3949c2d2e4c014fa68c71eafc"
+    },
+    "create-pull-request": {
+      "sha256": "07e01554928a9618985138acb4b057431763f44f3f639204f8d99f51d7fd5b89"
+    },
+    "create-rule": {
+      "sha256": "3f5ed337be3fe06a175827e5da828cfe14b9589ac28fa9d2802dbfc9b794fbd8"
+    },
+    "deterministify": {
+      "sha256": "390c536d7e5fd07df016f5d249acbee796cd19fdb184ed98aa30bcc33000a4a0"
+    },
+    "git-commit": {
+      "sha256": "93289d6218026fa450bac9cbd7e8806db450b3af93b425bbb9cf6b1dfbfe1957"
+    },
+    "project-doc": {
+      "sha256": "9f489aa3a3fa7fac49232d2ef46fcef5c45831037395350fe80aa02138a2ae5e"
+    },
+    "rpi-implement": {
+      "sha256": "a2d29defe25dd4230b183c9f53ec87496082476ed065c554c2203171955a2d37"
+    },
+    "rpi-plan": {
+      "sha256": "89079e71b5bb39bdaaf6d0ced43116bee1fcd3b2977dea806b3190b8e109474f"
+    },
+    "rpi-verify": {
+      "sha256": "56d0222cb73cbde954f2df1c302fdfb083a3036dad820103631e871201a4c03b"
+    },
+    "security-scan": {
+      "sha256": "e4219e386d015acb4c09ae888b31b04bf9b3cee60a10385248af71373bc445b7"
+    },
+    "spec-from-code": {
+      "sha256": "856a58797758cf2809e192485cbe2882b3f5f1604c91c6814411011bea370ac9"
+    },
+    "spec-review": {
+      "sha256": "daa7bb32de382d5d81088cb89baa61a88251d485c63d29681294bc23be0a36cb"
+    }
+  },
+  "templates": {
+    "sha256": "de4fa422b690164f157eb0ed17cf4b2a021740f24d1cf616c94accf4a5b8189e"
+  },
+  "schema": {
+    "sha256": "1a222cbac04915ed58ebda982a26c67fcd5d5d6dcd34664e067d282d4340e1ba"
+  }
+}

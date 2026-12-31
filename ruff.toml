@@ -1,0 +1,21 @@
+# Probable mistakes, not style. What each family looks for: https://docs.astral.sh/ruff/rules/
+target-version = "py311"
+line-length = 140
+
+[lint]
+select = [
+    "E", "F", "W", # mistakes and code that nobody uses
+    "B",           # traps of Python
+    "S",           # security
+    "UP",          # old ways
+    "SIM",         # detours
+    "PLE",         # certain errors
+    "C901",        # functions that do too many things: more than 10 ways through
+    "RUF100",      # permissions that are no longer needed
+]
+ignore = [
+    "S603", "S607", # they warn about any program that is started, also Git with fixed arguments
+]
+
+[lint.per-file-ignores]
+"tests/*" = ["S101", "E501"] # a test may say "assert", and a long example is easier to read in one line

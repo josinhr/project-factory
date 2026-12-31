@@ -1,0 +1,37 @@
+name: rpi
+version: 1
+description: What the project will do (specs) and how to get there (one plan with its tasks), approved by a person before coding
+artifacts:
+  - id: specs
+    generates: "specs/**/*.md"
+    description: What will change for whoever uses the project
+    template: spec.md
+    instruction: |
+      Write what the project does as seen from outside. Classes, libraries and steps do not belong here.
+
+      - Look at the specs that exist with `list --specs`. Use the same path to change one of them. Name a new one after something lasting that the project does (`order-refunds`), not after this change (`add-refund-button`).
+      - Each requirement is one behaviour, with SHALL or MUST, in fewer than 500 characters.
+      - Each scenario could be a test: concrete values in WHEN, and what can be observed in THEN. One for the main case, and another only for a limit or an error that behaves differently.
+      - To change a requirement, copy it whole under `## MODIFIED Requirements`, with all its scenarios, and edit the copy. What you leave out is lost.
+      - `## Purpose` only goes in a new spec, with at least 50 characters.
+      - If the change does not alter any behaviour, do not write specs: add `skip_specs: true` to `.openspec.yaml`.
+    requires: []
+
+  - id: plan
+    generates: plan.md
+    description: Goal, decisions and phases of work, each one with its contracts, its tests and its tasks
+    template: plan.md
+    instruction: |
+      Make it quick to read: a person approves it together with the specs. When two parts are one phase, which contracts to name, how to test each phase and what goes in each section is in `.agents/skills/rpi-plan/references/plan-guidelines.md`. Read it and follow it: those rules are not repeated here.
+
+      - Only the tasks of the phases are checkboxes: OpenSpec counts every `- [ ]` of the file as a task.
+      - `approved_at` and `approved_with` are the date and the words with which the user approved the plan. Leave them empty if nobody has said a clear yes.
+    requires:
+      - specs
+
+apply:
+  requires:
+    - plan
+  tracks: plan.md
+  instruction: |
+    Follow `.agents/skills/rpi-implement/SKILL.md`: only the first phase with tasks left, and then stop for the user to review it. Do not start if `approved_at` is empty.
